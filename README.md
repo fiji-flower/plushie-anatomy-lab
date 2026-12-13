@@ -19,6 +19,11 @@ Open `index.html` in any modern browser. There is no build step and no dependenc
 | Halo Fang | Feral Seraph |
 | Void Cherub | Feral Seraph / experimental |
 
+## Live pages
+
+- Plushie Anatomy Laboratory: https://fiji-flower.github.io/plushie-anatomy-lab/
+- Nacrexis Chrome Filament 012 — Embroidery Composition (claw machine unlock): https://fiji-flower.github.io/plushie-anatomy-lab/AngelMech-Nacrexis-Chrome-Filament-012.html
+
 ## Note
 
 Concept study / not canon. The recipe file records design choices, not a production mesh.
