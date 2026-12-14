@@ -1,5 +1,15 @@
 # Plushie Anatomy Laboratory
 
+## ⟡ Final version here
+
+The little lab grew up and got a bigger room. The final build of this specimen lives here:
+
+- **Secret Plushie Lab:** https://fiji-flower.github.io/secret-plushie-lab/
+
+Same plushie, final stitches. This page stays as the first study.
+
+---
+
 **Prototype.** An interactive concept study from NACREVOID / AngelMech: "Strange Little Things · Morphology & material trials".
 
 The finished claw machine unlock is live: https://fiji-flower.github.io/ultimate-claw-unlock/
